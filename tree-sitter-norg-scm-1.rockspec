@@ -25,5 +25,5 @@ build_dependencies = {
 build = {
   type = "treesitter-parser-cpp",
   lang = "norg",
-  sources = { "src/parser.c", "src/scanner.cc" },
+  sources = { "src/parser.c", "src/scanner.c" },
 }
